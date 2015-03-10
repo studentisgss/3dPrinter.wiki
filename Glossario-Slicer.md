@@ -32,6 +32,7 @@ Prima di iniziare la stampa dell’oggetto può essere utile fare qualche giro a
 Lo slicer permette di aggiustare numerosi parametri di stampa, tra cui: la velocità con cui stampare il perimetro, il numero di strati di cui è composto un “soffitto” o un “pavimento”, la velocità del flusso di materiale dell’estrusore, lo spessore di uno strato, la temperatura dell’estrusore, … La calibrazione dello slicer è la procedura con cui questi vengono scelti.
 
 Per ulteriori informazioni si veda http://reprap.org/wiki/Calibration
+
 Alcuni modelli utilizzabili per la calibrazione: http://www.thingiverse.com/thing:5573
 
 ## Retraction
