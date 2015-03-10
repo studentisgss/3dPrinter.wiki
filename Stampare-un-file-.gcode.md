@@ -1,4 +1,4 @@
-Queste istruzioni servono a stampare un file `.gcode` utilizzando il programma Printrun da interfaccia grafica.
+Queste istruzioni descrivono come stampare un file `.gcode` utilizzando il programma Printrun da interfaccia grafica.
 
 ## Istruzioni
 
