@@ -16,7 +16,7 @@ python pronterface.py
 
 - Collega la stampante al computer usando il cavetto usb
 
-- Eseguire il comando `dmesg | tail` e controllare il nome associato alla comunicazione seriale con la stampante (ad esempio `/dev/ttyUSB0`).
+- Esegui il comando `dmesg | tail` e controllare il nome associato alla comunicazione seriale con la stampante (ad esempio `/dev/ttyUSB0`).
 
 - Configura le opzioni di connessione e i parametri della stampante
     - port: `/dev/ttyUSB0` (o quella identificata al passo precedente)
