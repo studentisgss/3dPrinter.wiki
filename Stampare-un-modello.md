@@ -1,0 +1,30 @@
+Questi passi servono per stampareun file nel formato `*.gcode` utilizzando il programma Printrun.
+
+## Istruzioni
+
+- Installa [Printrun](https://github.com/kliment/Printrun)
+```
+sudo apt-get install python-serial python-wxgtk2.8 python-pyglet python-numpy cython python-libxml2 python-gobject python-dbus python-psutil git
+git clone https://github.com/kliment/Printrun.git
+cd Printrun
+```
+
+- Fai partire l'interfaccia grafica
+```
+python pronterface.py
+```
+
+- Collega la stampante al computer usando il cavetto usb
+
+- Eseguire il comando `dmesg | tail` e controllare il nome associato alla comunicazione seriale con la stampante (ad esempio `/dev/ttyUSB0`).
+
+- Configura le opzioni di connessione e i parametri della stampante
+    - port: `/dev/ttyUSB0` (o quella identificata al passo precedente)
+    - baud rate: 250000
+    - ...
+
+- Clicca sul pulsante `Load file` e seleziona il file `.gcode` da stampare
+
+- Clicca sul pulsante `Print`
+
+- La stampante (prima il piatto, poi l'estrusore) inizia a scaldarsi. Una volta raggiunta la temperatura necessaria comincerà a stampare
