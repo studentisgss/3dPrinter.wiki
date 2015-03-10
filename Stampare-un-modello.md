@@ -1,4 +1,4 @@
-Questi passi servono per stampareun file nel formato `*.gcode` utilizzando il programma Printrun.
+Queste istruzioni servono a stampare un file `*.gcode` utilizzando il programma Printrun da interfaccia grafica.
 
 ## Istruzioni
 
@@ -25,6 +25,9 @@ python pronterface.py
 
 - Clicca sul pulsante `Load file` e seleziona il file `.gcode` da stampare
 
+- Controlla che il modello da stampare sia stato caricato correttamente, osservando
+
 - Clicca sul pulsante `Print`
 
-- La stampante (prima il piatto, poi l'estrusore) inizia a scaldarsi. Una volta raggiunta la temperatura necessaria comincerà a stampare
+- La stampante (prima il piatto, poi l'estrusore) inizia a scaldarsi. Una volta raggiunta la temperatura necessaria comincerà a stampare. Non premere altri pulsanti dell'interfaccia perchè potrebbero interrompere o alterare la sequenza di comandi inviati alla stampante.
+
