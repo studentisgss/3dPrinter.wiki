@@ -7,6 +7,7 @@ Queste istruzioni descrivono come stampare un file `.gcode` utilizzando il progr
 sudo apt-get install python-serial python-wxgtk2.8 python-pyglet python-numpy cython python-libxml2 python-gobject python-dbus python-psutil git
 git clone https://github.com/kliment/Printrun.git
 cd Printrun
+sudo pip install -r requirements.txt
 ```
 
 - Fai partire l'interfaccia grafica
