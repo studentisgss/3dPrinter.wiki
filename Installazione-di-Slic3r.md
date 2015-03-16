@@ -17,7 +17,6 @@ Altre versioni sono disponibili alla pagina http://dl.slic3r.org/linux/
 
 Per installare eventuali librerie Perl mancanti (es. se compare un messaggio `Can't load ...`):
 ```
-sudo apt-get install cpanminus
 sudo cpan Wx
 sudo cpan OpenGL
 ```
