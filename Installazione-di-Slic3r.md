@@ -17,8 +17,7 @@ Altre versioni sono disponibili alla pagina http://dl.slic3r.org/linux/
 
 Per installare eventuali librerie Perl mancanti (es. se compare un messaggio `Can't load ...`):
 ```
-sudo cpan Wx
-sudo cpan OpenGL
+sudo cpan Wx OpenGL
 ```
 
 In generale, per installare una libreria Perl basta:
