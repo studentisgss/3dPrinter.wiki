@@ -34,9 +34,9 @@ python pronterface.py
 
 ## Istruzioni Windows
 
-- Installare Repetier (la versione 1.0.6 funziona)
-- Impostare baud rate 125000 in Repetier
-- (lasciare il valore di default 9600 bit/s nei parametri Windows della periferica)
-- caricare la configurazione `k8200_pla_standard_new_mod.ini`
-- caricare il `.gcode`
-- stampare
+- Installa Repetier (la versione 1.0.6 funziona)
+- Imposta baud rate 125000
+- (lascia il valore di default 9600 bit/s nei parametri Windows della periferica)
+- carica la configurazione `k8200_pla_standard_new_mod.ini`
+- carica il `.gcode`
+- fai partire la stampa
