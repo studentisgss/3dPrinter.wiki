@@ -1,6 +1,6 @@
 Queste istruzioni descrivono come stampare un file `.gcode` utilizzando il programma Printrun da interfaccia grafica.
 
-## Istruzioni
+## Istruzioni Linux
 
 - Installa [Printrun](https://github.com/kliment/Printrun)
 ```
@@ -32,3 +32,11 @@ python pronterface.py
 
 - La stampante (prima il piatto, poi l'estrusore) inizia a scaldarsi. Una volta raggiunta la temperatura necessaria comincerà a stampare. Non premere altri pulsanti dell'interfaccia perchè potrebbero interrompere o alterare la sequenza di comandi inviati alla stampante.
 
+## Istruzioni Windows
+
+- Installare Repetier (la versione 1.0.6 funziona)
+- Impostare baud rate 125000 in Repetier
+- (lasciare il valore di default 9600 bit/s nei parametri Windows della periferica)
+- caricare la configurazione `k8200_pla_standard_new_mod.ini`
+- caricare il `.gcode`
+- stampare
