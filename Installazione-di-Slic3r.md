@@ -1,3 +1,5 @@
+Queste istruzioni sono per Linux/Ubuntu.
+
 ## Versione precompilata
 
 Per scaricare una versione precompilata di Slic3r:
