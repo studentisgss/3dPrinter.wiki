@@ -1,3 +1,6 @@
+Documentazione Stampante 3D
+===========================
+
 A grandi linee, i passi necessari per stampare un modello sono:
 
 1. preparare il modello geometrico nel formato `.stl`;
