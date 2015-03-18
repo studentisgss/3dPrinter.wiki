@@ -1,4 +1,10 @@
 Documentazione Stampante 3D
 ===========================
 
-Selezionare una delle pagine dal menu laterale
+A grandi linee, i passi necessari per stampare un modello sono:
+
+1. preparare il modello geometrico nel formato `.stl`;
+
+2. convertire il modello geometrico `.stl` nelle istruzioni `.gcode`, usando uno "slicer" opportunamente configurato;
+
+3. inviare le istruzioni `.gcode` alla stampante.
