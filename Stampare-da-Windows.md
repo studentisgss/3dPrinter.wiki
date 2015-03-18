@@ -1,3 +1,5 @@
+Queste istruzioni descrivono come stampare un file `.gcode` utilizzando il programma Repetier.
+
 ## Istruzioni
 
 - Installa [Repetier](http://www.repetier.com/) (la versione `1.0.6` l'abbiamo provata e funziona)
