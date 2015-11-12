@@ -24,6 +24,8 @@ python pronterface.py
     - baud rate: 250000
     - ...
 
+- Dal terminale esegui `sudo adduser <tuoutente> dialout` per dare al tuo utente i permessi necessari per comunicare con la porta usb
+
 - Clicca sul pulsante `Load file` e seleziona il file `.gcode` da stampare
 
 - Controlla che il modello da stampare sia stato caricato correttamente, osservando l'anteprima 3D
