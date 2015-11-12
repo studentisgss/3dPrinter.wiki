@@ -2,6 +2,8 @@ Queste istruzioni descrivono come stampare un file `.gcode` utilizzando il progr
 
 ## Istruzioni
 
+- Esegui `sudo adduser <tuoutente> dialout` per dare al tuo utente i permessi necessari per comunicare con la porta usb. Fai il logout e login del tuo utente per applicare le modifiche.
+
 - Installa [Printrun](https://github.com/kliment/Printrun)
 ```
 sudo apt-get install python-serial python-wxgtk2.8 python-pyglet python-numpy cython python-libxml2 python-gobject python-dbus python-psutil git
@@ -23,8 +25,6 @@ python pronterface.py
     - port: `/dev/ttyUSB0` (o quella identificata al passo precedente)
     - baud rate: 250000
     - ...
-
-- Dal terminale esegui `sudo adduser <tuoutente> dialout` per dare al tuo utente i permessi necessari per comunicare con la porta usb
 
 - Clicca sul pulsante `Load file` e seleziona il file `.gcode` da stampare
 
