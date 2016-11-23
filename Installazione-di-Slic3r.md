@@ -2,7 +2,7 @@ Queste istruzioni sono per Linux/Ubuntu.
 
 ## Versione precompilata
 
-Per scaricare una versione precompilata di Slic3r:
+Per scaricare una versione precompilata di Slic3r(O la versione più recente):
 ```
 wget http://dl.slic3r.org/linux/slic3r-linux-x86_64-1-1-7-stable.tar.gz
 tar -xvf slic3r-linux-x86_64-1-1-7-stable.tar.gz
